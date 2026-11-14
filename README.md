@@ -1,3 +1,5 @@
+Moved: https://github.com/MegaStretch23/cipher-trainer
+
 # Classical Cipher Trainer
 
 Break classical ciphers and read every cryptanalysis step: Caesar, Atbash, Vigenere, simple substitution and columnar transposition.
